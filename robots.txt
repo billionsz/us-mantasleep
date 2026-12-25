@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-mantasleep.onrender.com/sitemap.xml
